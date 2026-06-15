@@ -1,0 +1,309 @@
+/* Container that centers everything on the screen */
+.Homepage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh; /* Takes up most of the viewport height */
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: #f8f9fa; /* Light, clean background */
+}
+
+/* Styled Heading */
+.Homepage h1 {
+    font-size: 2.5rem;
+    color: #2c3e50; /* Deep slate color */
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Styled Interactive Button */
+.Homepage button[type="button"] {
+    background-color: #3498db; /* Energetic blue color */
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px; /* Smooth rounded corners */
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(52, 152, 219, 0.2);
+    transition: all 0.2s ease-in-out; /* Makes hover animation smooth */
+}
+
+/* Button Hover State */
+.Homepage button[type="button"]:hover {
+    background-color: #2980b9; /* Slightly darker blue on hover */
+    transform: translateY(-2px); /* Lifts up slightly */
+    box-shadow: 0 6px 12px rgba(52, 152, 219, 0.3);
+}
+
+/* Button Active/Click State */
+.Homepage button[type="button"]:active {
+    transform: translateY(0); /* Pushes back down when clicked */
+    box-shadow: 0 2px 4px rgba(52, 152, 219, 0.2);
+}
+
+/* search page */
+
+/* Container styling for the search section */
+.searchPage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px; /* Puts clean spacing between input and search button */
+    margin-bottom: 2rem; /* Separates the form from the "Go Back" button */
+    width: 100%;
+    max-width: 500px; /* Prevents the bar from getting too wide on large screens */
+}
+
+/* Styled Input Field */
+.searchPage input[type="text"] {
+    flex: 1; /* Makes input stretch to take up available space */
+    font-size: 1.05rem;
+    padding: 12px 16px;
+    border: 2px solid #e2e8f0; /* Soft, light border */
+    border-radius: 8px;
+    outline: none;
+    background-color: #ffffff;
+    color: #2c3e50;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Input Focus State (When user clicks inside to type) */
+.searchPage input[type="text"]:focus {
+    border-color: #3498db; /* Changes border to theme blue */
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15); /* Soft outer glow */
+}
+
+/* Primary "Click To Search" Button */
+.searchPage button[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap; /* Prevents button text from breaking into two lines */
+    transition: all 0.2s ease-in-out;
+}
+
+.searchPage button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+
+/* Let's give that back button a cleaner utility design so it doesn't fight with search */
+.searchPage + button {
+    background-color: transparent;
+    color: #7f8c8d; /* Subtle gray color */
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 8px 16px;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 10px;
+    transition: all 0.2s ease-in-out;
+}
+
+.searchPage + button:hover {
+    background-color: #e2e8f0;
+    color: #2c3e50;
+    border-color: #95a5a6;
+}
+
+/* word details */
+/* Main Page Container */
+.wordDetails {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 30px 20px;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Global button spacing & standard look for layout actions */
+.wordDetails button[type="button"] {
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+}
+
+/* 1. VIEW ONE: Word Overview Screen Utilities */
+
+/* The top "Go Back" browser navigation link */
+.wordDetails button[type="button"]:first-of-type {
+    background: transparent;
+    color: #7f8c8d;
+    border: 1px solid #bdc3c7;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+.wordDetails button[type="button"]:first-of-type:hover {
+    background-color: #eaeded;
+    color: #2c3e50;
+}
+
+/* The heavy action button "Click For Definitions" below the WordCard */
+.wordDetails button[type="button"]:last-of-type {
+    background-color: #2ecc71; /* Distinct green accent for secondary actions */
+    color: white;
+    font-size: 1.05rem;
+    padding: 12px 26px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 25px;
+    box-shadow: 0 4px 6px rgba(46, 204, 113, 0.2);
+}
+
+.wordDetails button[type="button"]:last-of-type:hover {
+    background-color: #27ae60;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 12px rgba(46, 204, 113, 0.3);
+}
+
+.status-msg{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+/* 2. VIEW TWO: Meanings Section List Layout */
+
+.meanings-section {
+    width: 100%;
+    max-width: 600px; /* Kept focused to resemble a clean dictionary layout */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Heading for meanings list */
+.meanings-section h3 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin: 0;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+/* "Previous Page" navigation button inside meanings view */
+.meanings-section button[type="button"] {
+    align-self: flex-start; /* Keeps button bound neatly to the left wall */
+    background-color: transparent;
+    color: #3498db;
+    border: 1px solid #3498db;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.meanings-section button[type="button"]:hover {
+    background-color: rgba(52, 152, 219, 0.08);
+}
+
+
+/* 3. COMPONENT HOOKS (Styles to help structure child nodes if needed) */
+
+/* Ensures the dynamic component files wrap with structural spacing */
+.wordDetails > div {
+    width: 100%;
+    max-width: 550px;
+}
+
+/* word card */
+/* Card Container */
+.word-card {
+    background-color: #ffffff;
+    padding: 24px 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Soft, elegant shadow */
+    border-left: 5px solid #3498db; /* The colorful accent bar on the left */
+    margin: 20px 0;
+    text-align: left; /* Aligns text neatly to the left */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Word Heading */
+.word-card h1 {
+    font-size: 2.8rem;
+    color: #2c3e50;
+    margin: 0 0 8px 0; /* Clears unnecessary space around the heading */
+    text-transform: capitalize; /* Automatically capitalizes the first letter of the word */
+    letter-spacing: -0.5px;
+}
+
+/* Phonetic Text Layout */
+.word-card p {
+    font-size: 1.1rem;
+    color: #7f8c8d; /* Subtle gray for structural text */
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace; /* Monospace gives phonetics a classic dictionary vibe */
+    background-color: #f8f9fa;
+    display: inline-block; /* Wraps background tightly around the text */
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+/* meaning card */
+
+/* Individual Meaning Card Container */
+.meaning-card {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04); /* Very light shadow for layering */
+    margin-bottom: 20px;
+    text-align: left;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #edf2f7; /* Soft border boundary */
+}
+
+/* Part of Speech Header (noun, verb, etc.) */
+.meaning-card h3 {
+    font-size: 1.25rem;
+    color: #e74c3c; /* Elegant coral/red color to highlight the grammar type */
+    margin: 0 0 12px 0;
+    font-style: italic; /* Italics make parts of speech look traditional */
+    text-transform: lowercase;
+    font-weight: 600;
+}
+
+/* Definitions List Container */
+.meaning-card ul {
+    margin: 0;
+    padding-left: 20px; /* Indents bullets nicely */
+    color: #2c3e50;
+}
+
+/* Individual Definition Bullet Points */
+.meaning-card li {
+    font-size: 1.05rem;
+    line-height: 1.6; /* Adds breathing room between lines of text */
+    margin-bottom: 12px; /* Spacing between different definition bullets */
+    color: #34495e;
+}
+
+/* Target the last bullet point to clean up extra bottom margins */
+.meaning-card li:last-child {
+    margin-bottom: 0;
+}
